@@ -1,3 +1,5 @@
+# It converts raw stock market data into clean, validated data that the rest of InvestIQ can safely use
+
 from __future__ import annotations
 import io
 import json
